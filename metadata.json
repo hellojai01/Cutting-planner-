@@ -1,0 +1,6 @@
+{
+  "name": "CUTTING PLANNER",
+  "description": "Intelligent cutting plan management system for fabrication and manufacturing companies. Built by THE FOUNDER CIRCLE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
